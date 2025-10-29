@@ -1,133 +1,102 @@
-<!-- 🌌 CYBER AURA — FLIP EDITION -->
-<!-- GitHub README for: 💙 Saliha Haleem -->
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,100:004e92&height=180&section=header&text=Saliha%20Haleem%20🌌&fontSize=45&fontColor=E0EFFF&animation=fadeIn" />
-</div>
+<!-- 🌌 SALIHA HALEEM — CYBERNOVA (FLIP ANIMATION NEON EDITION) -->
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=27&duration=3000&pause=800&color=4DA6FF&center=true&vCenter=true&width=820&lines=Saliha+Haleem;BS+Cyber+Security+Student;Code+Creator+%7C+Cyber+Explorer+%F0%9F%94%90;Passionate+Learner+%7C+Digital+Defender" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=800&lines=💫+Saliha+Haleem;⚡+aka+CyberNova;👩‍💻+Cybersecurity+Learner+%7C+Digital+Defender;🌐+Coding+the+Future,+Securing+the+Present" alt="Typing Animation" />
 </h1>
 
 <p align="center">
-  🌙 <b>Curious Mind</b> &nbsp;|&nbsp; 🧠 <b>Cyber Learner</b> &nbsp;|&nbsp; ⚡ <b>Creative Thinker</b>
+  <img src="https://media.giphy.com/media/hpXdHPfFI5wTABdDx9/giphy.gif" width="200" alt="Cyber Animation">
 </p>
 
 ---
 
-### 🧠 About Me
-Hey there! I’m **Saliha Haleem**, a **Cyber Security Student** from Pakistan 🇵🇰.  
-I love to blend creativity with logic — designing secure systems with a classy cyber aesthetic.  
-My mission? ✨ *Code. Secure. Evolve.*
+### 💫 About Me  
 
-> 💭 *"Cybersecurity isn’t just protection — it’s an art of defense."*
+I’m **Saliha Haleem**, also known online as **CyberNova** — a passionate **Cybersecurity Student from Pakistan 🇵🇰**.  
+💻 Skilled in **C++, Java, Python, HTML, and CSS**, I love blending **creativity with cyber defense** to build secure and aesthetic digital experiences.  
 
----
-
-### 🚀 Currently Exploring
-- 🐧 **Kali Linux** — ethical hacking & penetration testing tools  
-- 💻 **Visual Studio / Dev C++** — programming & debugging  
-- 🧩 **Python & Java** — problem-solving & project building  
-- 🌐 **HTML / CSS** — crafting interactive and secure front-end designs  
+⚡ *Flipping ideas into innovation — one line of code at a time.*  
 
 ---
 
-### 💼 Featured Projects
+### 🧩 Languages I Code In  
 
-<div align="center">
-  <div style="display:flex;justify-content:center;gap:20px;flex-wrap:wrap;">
+<p align="center" style="animation: flipInX 1.5s ease-in-out;">
+  <img src="https://skillicons.dev/icons?i=cpp,java,python,html,css&theme=dark" height="60" />
+</p>
 
-  <!-- Flip Card 1 -->
-  <div style="perspective:1000px;width:240px;">
-    <div style="position:relative;width:100%;height:200px;transform-style:preserve-3d;transition:transform 0.8s;" 
-         onmouseover="this.style.transform='rotateY(180deg)'" 
-         onmouseout="this.style.transform='rotateY(0deg)'">
-      <div style="position:absolute;width:100%;height:100%;backface-visibility:hidden;background:#0b132b;border-radius:20px;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#4DA6FF;">
-        <h3>🌦️ Weather App</h3>
-        <p>Python, API</p>
-      </div>
-      <div style="position:absolute;width:100%;height:100%;backface-visibility:hidden;background:#1c2541;border-radius:20px;transform:rotateY(180deg);display:flex;justify-content:center;align-items:center;color:white;padding:10px;">
-        <p>Displays real-time weather data with a clean cyber GUI.</p>
-      </div>
-    </div>
-  </div>
+---
 
-  <!-- Flip Card 2 -->
-  <div style="perspective:1000px;width:240px;">
-    <div style="position:relative;width:100%;height:200px;transform-style:preserve-3d;transition:transform 0.8s;" 
-         onmouseover="this.style.transform='rotateY(180deg)'" 
-         onmouseout="this.style.transform='rotateY(0deg)'">
-      <div style="position:absolute;width:100%;height:100%;backface-visibility:hidden;background:#0b132b;border-radius:20px;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#4DA6FF;">
-        <h3>📝 To-Do List App</h3>
-        <p>Python (Tkinter)</p>
-      </div>
-      <div style="position:absolute;width:100%;height:100%;backface-visibility:hidden;background:#1c2541;border-radius:20px;transform:rotateY(180deg);display:flex;justify-content:center;align-items:center;color:white;padding:10px;">
-        <p>Smart task manager with GUI & local save feature.</p>
-      </div>
-    </div>
-  </div>
+### ⚙️ Tools I Use  
 
-  <!-- Flip Card 3 -->
-  <div style="perspective:1000px;width:240px;">
-    <div style="position:relative;width:100%;height:200px;transform-style:preserve-3d;transition:transform 0.8s;" 
-         onmouseover="this.style.transform='rotateY(180deg)'" 
-         onmouseout="this.style.transform='rotateY(0deg)'">
-      <div style="position:absolute;width:100%;height:100%;backface-visibility:hidden;background:#0b132b;border-radius:20px;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#4DA6FF;">
-        <h3>💻 Portfolio Website</h3>
-        <p>HTML / CSS</p>
-      </div>
-      <div style="position:absolute;width:100%;height:100%;backface-visibility:hidden;background:#1c2541;border-radius:20px;transform:rotateY(180deg);display:flex;justify-content:center;align-items:center;color:white;padding:10px;">
-        <p>Personal web portfolio showcasing my cybersecurity skills.</p>
-      </div>
-    </div>
-  </div>
+<p align="center" style="animation: flipInY 2s ease-in-out;">
+  <img src="https://img.shields.io/badge/Visual%20Studio-000000?style=for-the-badge&logo=visualstudio&logoColor=00FFFF" />
+  <img src="https://img.shields.io/badge/Dev%20C++-000000?style=for-the-badge&logo=c%2B%2B&logoColor=00FFFF" />
+  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-000000?style=for-the-badge&logo=cisco&logoColor=00FFFF" />
+  <img src="https://img.shields.io/badge/Kali%20Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=00FFFF" />
+</p>
 
-  </div>
+---
+
+### 🚀 Featured Projects  
+
+<div align="center" style="animation: flipInX 2s;">
+  
+#### 🌤️ Weather Forecasting App  
+☁️ Built using **HTML & CSS**, this app features **flip animations**, **responsive design**, and a **neon-themed interface**.  
+
+#### 📝 To-Do List Application  
+📋 Created in **Python**, this app simplifies daily planning with an **interactive UI** and **cyber-aesthetic visuals**.  
+
+<img src="https://media.giphy.com/media/QTfX9Ejfra3ZmNxh6B/giphy.gif" width="450" alt="Flip Animation Project" />
 </div>
 
 ---
 
-### ⚙️ Tech Stack
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,python,html,css,kali,visualstudio,vscode,git,canva,cisco&perline=7" height="45" />
+### 🧠 Cyber Tools I Explore  
+
+<p align="center" style="animation: flipInY 1.5s;">
+  <img src="https://img.shields.io/badge/Network%20Security-000000?style=for-the-badge&logo=wireshark&logoColor=00FFFF" />
+  <img src="https://img.shields.io/badge/Penetration%20Testing-000000?style=for-the-badge&logo=hackaday&logoColor=00FFFF" />
+  <img src="https://img.shields.io/badge/Linux%20Forensics-000000?style=for-the-badge&logo=linux&logoColor=00FFFF" />
 </p>
 
 ---
 
-### 💫 Cyber Vibes
-<div align="center">
-  <img src="https://media.tenor.com/VWbGxJ8p4H8AAAAd/hacker-anonymous.gif" width="380px" />
-  <img src="https://i.pinimg.com/originals/28/fb/9d/28fb9d2a3f52cb4f7b24b8efaf78d83e.gif" width="400px" />
-</div>
+### 📊 GitHub Analytics  
 
----
-
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SalihaHaleem&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=4DA6FF&icon_color=4DA6FF" height="150" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SalihaHaleem&theme=blueberry&hide_border=true" height="150" />
+<p align="center" style="animation: flipInX 1.5s;">
+  <img src="https://github-readme-stats.vercel.app/api?username=salihahaleem&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=00FFFF&icon_color=00FFFF&text_color=B0E0E6" height="160" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=salihahaleem&theme=dark&hide_border=true&background=000000&ring=00FFFF&fire=00FFFF&currStreakLabel=00FFFF" height="160" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SalihaHaleem&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=4DA6FF" height="120" />
+<p align="center" style="animation: flipInY 2s;">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=salihahaleem&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=00FFFF&text_color=B0E0E6" height="160" />
 </p>
 
 ---
 
-### 🌐 Connect With Me
-<p align="center">
-  <a href="mailto:haleemsaliha1@gmail.com"><img src="https://img.shields.io/badge/Gmail-003366?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/SalihaHaleem"><img src="https://img.shields.io/badge/GitHub-001F3F?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="http://linkedin.com/in/saliha-haleem-b0646638b"><img src="https://img.shields.io/badge/LinkedIn-004080?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+### 🌐 Connect With Me  
+
+<p align="center" style="animation: flipInX 1.5s;">
+  <a href="mailto:haleemsaliha1@gmail.com"><img src="https://img.shields.io/badge/📧%20Email-00FFFF?style=for-the-badge&logo=gmail&logoColor=000000" /></a>
+  <a href="https://linkedin.com/in/saliha-haleem-b0646638b"><img src="https://img.shields.io/badge/💼%20LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FFFF" /></a>
+  <a href="https://github.com/salihahaleem"><img src="https://img.shields.io/badge/💻%20GitHub-000000?style=for-the-badge&logo=github&logoColor=00FFFF" /></a>
 </p>
 
 ---
 
-> ⚡ *Securing the unseen, coding the unknown — Saliha Haleem 🌌*
+<h3 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=750&lines=“Hack+the+Future,+Defend+the+Present.”;“Code,+Create,+Secure.”;“CyberNova+—+Flipping+Innovation+Into+Reality.”" alt="Quote Animation" />
+</h3>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,100:004e92&height=120&section=footer&animation=fadeIn" />
-</div>
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FFFF&height=100&section=footer&text=🌙+Saliha+Haleem+—+CyberNova+🌙&fontColor=000000&fontAlignY=40" />
+</p>
+
+
 
 
 
